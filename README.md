@@ -21,7 +21,7 @@ cp -r assets/* ~/.local/share/miau/
 ## Usage
 
 ```bash
-meow
+miau
 ```
 
 It grabs a random image from `~/.local/share/miau/` and pipes it through `chafa`.
