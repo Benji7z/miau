@@ -26,5 +26,5 @@ fn main() {
     process::Command::new("chafa")
                                     .arg(file.expect("No files were found!"))
                                     .status()
-                                    .expect("a");
+                                    .expect("Something went wrong!");
 }
