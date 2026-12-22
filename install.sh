@@ -4,9 +4,9 @@ set -e
 cargo build --release
 
 mkdir -p ~/.local/bin
-mkdir -p ~/.local/share/meow
+mkdir -p ~/.local/share/miau
 
-cp target/release/meow ~/.local/bin/
-cp -r assets/* ~/.local/share/meow/
+cp target/release/miau ~/.local/bin/
+cp -r assets/* ~/.local/share/miau/
 
-echo "meow installed"
+echo "miau installed"

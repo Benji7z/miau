@@ -21,7 +21,7 @@ fn get_random_file(dir: PathBuf) -> Option<PathBuf> {
 }
 
 fn main() {
-    let mut dir = dirs::data_dir().unwrap().join("meow");
+    let mut dir = dirs::data_dir().unwrap().join("miau");
     if !dir.exists() {
         dir = PathBuf::from("/usr/share/meow");
     }
