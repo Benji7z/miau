@@ -1,4 +1,4 @@
-# meow
+# miau
 
 Picks a random cat image and prints it to your terminal using [chafa](https://github.com/hpjansson/chafa).
 
@@ -14,8 +14,8 @@ Or build it yourself:
 
 ```bash
 cargo build --release
-cp target/release/meow ~/.local/bin/
-cp -r assets/* ~/.local/share/meow/
+cp target/release/miau ~/.local/bin/
+cp -r assets/* ~/.local/share/miau/
 ```
 
 ## Usage
@@ -24,7 +24,7 @@ cp -r assets/* ~/.local/share/meow/
 meow
 ```
 
-It grabs a random image from `~/.local/share/meow/` and pipes it through `chafa`.
+It grabs a random image from `~/.local/share/miau/` and pipes it through `chafa`.
 
 ## Assets
 
@@ -38,4 +38,4 @@ Includes a small gallery of cat photos:
 - vacuum.png
 - shocked.png
 
-Drop more images in `~/.local/share/meow/` if you want. It supports png, jpeg, jpg, and webp.
+Drop more images in `~/.local/share/miau/` if you want. It supports png, jpeg, jpg, and webp.
