@@ -27,7 +27,7 @@ fn main() {
     }
     let file = get_random_file(dir);
     process::Command::new("chafa")
-                                    .arg(file.expect("No files were found!"))
-                                    .status()
-                                    .expect("Something went wrong!");
+    .arg(file.expect("No files were found!"))
+    .status()
+    .expect("Something went wrong!");
 }
